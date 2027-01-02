@@ -36,7 +36,7 @@ class Anushree:
 > *"I didn't choose the AI life — the AI life chose me. Then I fine-tuned it."*
 
 - 🤖 **AI/ML nerd** who got hopelessly addicted to Agentic workflows
-- 🔗 Exploring **LangChain, LangGraph, and multi-agent systems** like it's a sport
+- 🔗 Exploring **AI, and multi-agent systems** like it's a sport
 - 🏗️ Backend builder who believes clean architecture > clever hacks
 - 🎤 Attended **Agentic AI Summits** and came back with big dreams and mild existential crises
 - 📚 Perpetual learner — currently somewhere between *"I understand this"* and *"wait, what?"*
@@ -51,9 +51,8 @@ class Anushree:
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
 
 ### ⚙️ Frameworks & Backend
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -69,7 +68,6 @@ class Anushree:
 
 ### ☁️ Tools & Cloud
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
